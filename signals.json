@@ -1,6 +1,15 @@
 [
   {
     "layer": 7,
+    "date": "2026-12-07",
+    "title": "OECD.AI Index",
+    "url": "https://oecd.ai/en/ai-index/overview",
+    "source": "OECD",
+    "num": "#097",
+    "id": "signal-oecd-ai-index"
+  },
+  {
+    "layer": 7,
     "date": "2026-12-03",
     "title": "Eight European groups join forces at Paris Tech Creators summit to 'win the AI race'",
     "url": "https://www.euronews.com/2026/12/03/eight-european-groups-join-forces-at-paris-tech-creators-summit-to-win-the-ai-race",
