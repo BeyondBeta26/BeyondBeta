@@ -5,7 +5,7 @@
     "title": "Kritische Rohstoffe: EU-Kommission wählt 19 strategische Projekte aus",
     "url": "https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/kritische-rohstoffe-eu-kommission-wahlt-19-strategische-projekte-aus-2026-12-08_de",
     "source": "Europäische Kommission",
-    "num": "#098",
+    "num": "#099",
     "id": "signal-kritische-rohstoffe-eu-kommission-w-hlt-19-st"
   },
   {
@@ -14,8 +14,17 @@
     "title": "OECD.AI Index",
     "url": "https://oecd.ai/en/ai-index/overview",
     "source": "OECD",
-    "num": "#097",
+    "num": "#098",
     "id": "signal-oecd-ai-index"
+  },
+  {
+    "layer": 0,
+    "date": "2026-12-04",
+    "title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+    "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/",
+    "source": "Politico",
+    "num": "#097",
+    "id": "signal-eu-to-slash-exports-on-critical-minerals-scra"
   },
   {
     "layer": 7,
